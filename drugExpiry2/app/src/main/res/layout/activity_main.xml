@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/root">
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Drug Expiry Management"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:layout_marginTop="30dp"
+        android:textStyle="bold"
+        android:background="@drawable/yellow"
+        android:textColor="@color/black"
+        android:textSize="20dp"/>
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        >
+        <androidx.appcompat.widget.AppCompatButton
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/expiredbutton"
+            android:text="Expired"
+            android:layout_columnWeight="1"
+            android:background="@drawable/button"
+            android:textColor="#ffffff"
+            android:layout_margin="10dp"
+            />
+        <androidx.appcompat.widget.AppCompatButton
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/goingExpired"
+            android:layout_columnWeight="1"
+            android:text="Going to Expired"
+            android:layout_margin="10dp"
+            android:textColor="#ffffff"
+            android:background="@drawable/button"
+            />
+    </GridLayout>
+    <androidx.appcompat.widget.AppCompatButton
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="20dp"
+        android:layout_gravity="center"
+        android:padding="10dp"
+        android:text="Add New Lot"
+        android:background="@drawable/button"
+        android:textColor="#ffffff"
+        android:id="@+id/adding"/>
+    <androidx.appcompat.widget.AppCompatButton
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text="Selling Medicine"
+        android:textColor="#ffffff"
+        android:background="@drawable/button"
+        android:padding="10dp"
+        android:id="@+id/selling"/>
+    <androidx.appcompat.widget.AppCompatButton
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text="View Inventory"
+        android:textColor="#ffffff"
+        android:background="@drawable/button"
+        android:padding="10dp"
+        android:layout_marginTop="20dp"
+        android:id="@+id/view"/>
+
+</LinearLayout>
